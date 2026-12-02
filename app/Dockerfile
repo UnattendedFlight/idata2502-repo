@@ -1,5 +1,5 @@
 # use slim image for a lightweight base
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 # security fixes relesed after the base image was built
 # (like the ones flagged by the Trivy scan in CI
